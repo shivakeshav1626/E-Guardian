@@ -24,7 +24,7 @@ if (process.env.MONGODB_URI) {
   connectDB();
 }
 
-// Health check route
+// Health check route //
 app.get('/health', (req, res) => {
   res.status(200).json({ 
     status: 'OK', 
